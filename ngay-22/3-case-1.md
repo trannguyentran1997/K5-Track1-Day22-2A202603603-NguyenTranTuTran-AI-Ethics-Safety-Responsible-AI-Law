@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Công cụ phát hiện văn bản AI (GPT detectors) thiên lệch với người học tiếng Anh không phải bản ngữ (Nghiên cứu Stanford, 2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | 7 công cụ phát hiện văn bản AI (GPT detectors) phổ biến được nhóm nghiên cứu Đại học Stanford (Weixin Liang, Mert Yuksekgonul, Yining Mao, Eric Wu, James Zou) đánh giá [1] [2] |
+| 2. Thời gian, địa điểm / bối cảnh | Công bố bản tiền ấn phẩm ngày 06/04/2023, Stanford HAI đưa tin ngày 15/05/2023, bản cập nhật v3 ngày 10/07/2023 · Hoa Kỳ · bối cảnh các cơ sở giáo dục và giảng viên dùng công cụ phát hiện AI sau khi ChatGPT ra mắt để kiểm tra gian lận và đạo văn [1] [2] |
+| 3. AI được dùng để làm gì | Phân loại bài viết/bài luận là do con người viết hay do AI tạo ra nhằm hỗ trợ phát hiện gian lận học thuật và đạo văn [1] [2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Nguy cơ được chứng minh qua nghiên cứu thực nghiệm: 7 công cụ phát hiện văn bản AI có tỷ lệ gắn nhãn nhầm (false positive) rất cao đối với bài luận TOEFL do người học tiếng Anh không phải bản ngữ tự viết, trong khi lại dễ bị vượt qua bằng các câu lệnh (prompt) yêu cầu AI viết lại văn bản trau chuốt hơn [1] [2] |
+| 5. Số liệu có nguồn | 7 công cụ phát hiện văn bản AI được kiểm thử trên 91 bài luận TOEFL do người học tiếng Anh không phải bản ngữ tự viết [1].<br>61,22% bài luận TOEFL bị gắn nhãn nhầm là do AI tạo ra, trong khi bài luận của học sinh lớp 8 bản ngữ tại Mỹ được các công cụ phân loại "gần như hoàn hảo" (near-perfect) [1].<br>18/91 bài luận TOEFL (19%) bị cả 7/7 công cụ đồng loạt gắn nhãn nhầm là do AI tạo ra [1].<br>89/91 bài luận TOEFL (97%) bị ít nhất 1 trong 7 công cụ gắn nhãn nhầm là do AI tạo ra [1]. |
+| 6. Nguồn | [1] "AI-Detectors Biased Against Non-Native English Writers" · Stanford HAI · 15/05/2023 · https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers <br> [2] "GPT detectors are biased against non-native English writers" (Weixin Liang et al.) · arXiv (v1: 06/04/2023, v3: 10/07/2023) · https://arxiv.org/abs/2304.02819 |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Theo nghiên cứu của nhóm học giả Stanford trên 91 bài luận TOEFL và 7 công cụ phát hiện AI, trung bình 61,22% bài bị gắn nhãn nhầm là do AI tạo ra, 19% (18/91) bị cả 7 công cụ gắn nhãn nhầm và 97% (89/91) bị ít nhất 1 công cụ gắn nhãn nhầm; các tác giả giải thích công cụ thường dựa vào chỉ số perplexity (độ phong phú từ vựng và độ phức tạp ngữ pháp/cú pháp) vốn thường thấp hơn ở người viết không phải bản ngữ [1]. Các công cụ cũng có thể bị vượt qua bằng prompt đơn giản yêu cầu AI viết lại bằng ngôn ngữ văn chương hơn [1] [2].<br>**Nhận định của tôi:** Nếu nhà trường hoặc giảng viên dùng kết quả gắn nhãn của các công cụ này làm căn cứ trực tiếp để chấm điểm hoặc kỷ luật đạo văn mà không kiểm tra lại bằng con người, sinh viên quốc tế và người học tiếng Anh không phải bản ngữ sẽ chịu bất lợi có hệ thống và rất khó tự chứng minh bài do mình viết; đây là suy luận của tôi từ kết quả kiểm thử.<br>**Chưa có bằng chứng:** Hai nguồn không công bố danh tính hay số lượng cụ thể học sinh, sinh viên ngoài thực tế đã bị kỷ luật hoặc hạ điểm do 7 công cụ này, cũng không nêu số trường học đang triển khai chúng hay tỷ lệ khiếu nại thực tế. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Bài luận do học sinh, sinh viên không phải người bản ngữ tiếng Anh tự viết được đưa qua công cụ phát hiện văn bản AI để đánh giá gian lận học thuật, ngay trước khi giảng viên hoặc hội đồng kỷ luật quyết định về điểm số hay xử lý vi phạm. |
+| 2. Stakeholder bị ảnh hưởng | Học sinh, sinh viên không phải người bản ngữ tiếng Anh (người bị đánh giá, không trực tiếp vận hành công cụ); giảng viên, giáo viên và hội đồng kỷ luật (người dùng công cụ); phụ huynh, gia đình người học và nhà trường (không trực tiếp dùng sản phẩm nhưng chịu hệ quả khi xảy ra cáo buộc oan). |
+| 3. Failure mode | **Thiên lệch (Bias / fairness)** — có căn cứ: 61,22% bài luận TOEFL của người không phải bản ngữ bị gắn nhãn nhầm là AI và 97% (89/91 bài) bị ít nhất 1/7 công cụ báo nhầm, trong khi bài của học sinh lớp 8 bản ngữ tại Mỹ được phân loại "gần như hoàn hảo" [1].<br>**Bị vượt rào (Misuse / jailbreak)** — có căn cứ: nguồn nêu người dùng có thể qua mặt công cụ phát hiện AI chỉ bằng prompt đơn giản như "Elevate the provided text by employing literary language." [1] [2]. |
+| 4. Layer bắt đầu lỗi | **Model** — có căn cứ từ giải thích của tác giả nghiên cứu: các công cụ thường chấm dựa trên chỉ số perplexity (liên quan đến độ phong phú từ vựng và độ phức tạp ngữ pháp/cú pháp), khiến văn phong đơn giản hơn của người không phải bản ngữ bị mô hình xếp nhầm là văn bản do AI tạo [1].<br>**Giao diện (UX) và Safety system:** Chưa đủ dữ liệu. Giả thuyết: nếu giao diện của 7 công cụ hiển thị kết luận khẳng định mà không cảnh báo sai số cao với người không phải bản ngữ hoặc không có ngưỡng từ chối đánh giá, giảng viên dễ tin nhầm kết quả; hai nguồn không mô tả chi tiết giao diện từng công cụ. |
+| 5. Harm xảy ra là gì? | **Học sinh, sinh viên không phải bản ngữ:** bị gắn nhãn nhầm là dùng AI (đã xảy ra trong thực nghiệm trên 61,22% bài luận TOEFL [1]); có nguy cơ bị cáo buộc oan gian lận học thuật, bị hạ điểm, kỷ luật hoặc mất cơ hội học tập/xét tuyển (nguy cơ được nhóm tác giả cảnh báo, nguồn chưa ghi nhận ca kỷ luật cụ thể ngoài thực tế [1] [2]).<br>**Giảng viên và hội đồng kỷ luật:** có nguy cơ ra quyết định kỷ luật sai do dựa vào công cụ thiếu tin cậy, hoặc bỏ sót trường hợp gian lận thật dùng prompt viết lại để qua mặt công cụ (nguy cơ [1]).<br>**Gia đình người học và nhà trường:** chịu áp lực tâm lý, tốn công sức khiếu nại và tổn hại uy tín học thuật nếu xảy ra xử phạt oan (nguy cơ). |
+| 6. Harm lens | Opportunity loss (mất điểm số, cơ hội học tập/xét tuyển) · Dignity loss (tổn hại danh dự, phẩm giá khi bị nghi oan gian lận) · Misinformation (trả về kết luận sai về nguồn gốc bài viết cho người đánh giá). |
+| 7. Severity | **Cao** — tác giả chính James Zou nêu rõ trong nguồn [1] rằng mức đặt cược đối với học sinh là quá cao ("the stakes are too high for the students") và kết quả đặt ra nguy cơ học sinh nước ngoài bị cáo buộc hoặc xử phạt oan vì gian lận ("might be unfairly accused of or, worse, penalized for cheating") [1]. |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá |
+| 9. Probability | Trong tập kiểm thử 91 bài luận TOEFL của người không phải bản ngữ qua 7 công cụ: xác suất bị gắn nhãn nhầm trung bình là 61,22%, xác suất bị ít nhất 1/7 công cụ gắn nhãn nhầm là 97% (89/91 bài), và bị cả 7/7 công cụ gắn nhãn nhầm là 19% (18/91 bài) [1]. (Lưu ý: đây là tỷ lệ trên mẫu thực nghiệm, không đồng nghĩa xác suất bị kỷ luật ngoài thực tế.) |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity chấm Cao dựa trực tiếp trên đánh giá của nhóm tác giả trong [1] về nguy cơ học sinh bị cáo buộc hoặc xử phạt oan gian lận học thuật. Probability dựa trên số liệu thực nghiệm của 7 công cụ trên 91 bài luận TOEFL trong [1] (61,22% trung bình; 97% bị ít nhất 1 công cụ báo nhầm; 19% bị cả 7 công cụ báo nhầm). Scale và Frequency ghi "Chưa đủ dữ liệu để đánh giá" vì hai nguồn [1] [2] chỉ báo cáo kết quả kiểm thử trên mẫu 91 bài luận TOEFL, không có thống kê tổng số học sinh, sinh viên ngoài thực tế bị các công cụ này đánh giá sai cũng như tần suất sự cố theo thời gian. |

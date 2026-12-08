@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Thuật toán chuẩn hóa điểm thi A-level của Ofqual tại Anh (2020)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Ofqual (Cơ quan quản lý khảo thí và bằng cấp Vương quốc Anh) · mô hình thuật toán chuẩn hóa điểm thi Direct Centre Performance (DCP) [1] |
+| 2. Thời gian, địa điểm / bối cảnh | Công bố kết quả ngày 13/08/2020, hủy bỏ kết quả thuật toán ngày 17/08/2020 · Anh (England) · kỳ thi THPT A-level mùa hè 2020 bị hủy do đại dịch COVID-19 nên phải tính điểm thay thế từ đánh giá của giáo viên (Centre Assessment Grades — CAG) và thứ hạng học sinh [1] [2] |
+| 3. AI được dùng để làm gì | Chuẩn hóa và điều chỉnh điểm thi dự đoán do giáo viên đề xuất (CAG) dựa trên phân bố điểm lịch sử của từng trường học và thành tích trước đó của học sinh, nhằm tính điểm A-level chính thức để xét tuyển đại học [1] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Sự cố đã xảy ra: thuật toán hạ điểm gần 40% lượt chấm A-level so với đánh giá của giáo viên, đồng thời quy tắc ưu tiên điểm giáo viên cho lớp nhỏ dưới 15 học sinh góp phần tạo chênh lệch rõ rệt giữa trường tư thục và trường công lập/cao đẳng, gây phản ứng dữ dội và buộc Ofqual phải xin lỗi, hủy bỏ kết quả thuật toán sau 4 ngày [1] [2] |
+| 5. Số liệu có nguồn | 718.276 tổng số lượt chấm A-level tại Anh được đưa qua quy trình chuẩn hóa (Báo cáo tạm thời Ofqual, Bảng 9.8, trang 135) [1].<br>39,1% lượt chấm A-level bị hạ điểm so với điểm giáo viên đề xuất (gồm 35,6% bị hạ 1 bậc, 3,3% bị hạ 2 bậc và 0,2% bị hạ từ 3 bậc trở lên), trong khi 58,7% giữ nguyên và 2,2% được nâng 1 bậc (Bảng 9.8, trang 135) [1].<br>Lớp học có dưới 15 học sinh được mô hình đặt trọng số lớn hơn vào điểm dự đoán của giáo viên thay vì dữ liệu lịch sử trường (Tóm tắt báo cáo, trang 4) [1].<br>Tỷ lệ đạt điểm A trở lên năm 2020 so với 2019 tăng +4,7 điểm phần trăm ở trường tư thục (Independent, 530 trường: từ 43,9% lên 48,6%), trong khi chỉ tăng +2,0 điểm phần trăm ở trường công lập tổng hợp (Secondary comprehensive, 510 trường: từ 19,8% lên 21,8%) và +0,3 điểm phần trăm ở trường Sixth form/FE/tertiary (219 trường: từ 20,5% lên 20,8%) (Bảng 9.10, trang 136) [1]. |
+| 6. Nguồn | [1] "Awarding GCSE, AS & A levels in summer 2020: interim report" (Ofqual/20/6656/1 & Executive summary Ofqual/20/6656/2) · Ofqual (GOV.UK) · 13/08/2020 · https://www.gov.uk/government/publications/awarding-gcse-as-a-levels-in-summer-2020-interim-report <br> [2] "Statement from Roger Taylor, Chair, Ofqual" · Ofqual (GOV.UK) · 17/08/2020 · https://www.gov.uk/government/news/statement-from-roger-taylor-chair-ofqual |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Theo báo cáo chính thức của Ofqual [1], trên 718.276 lượt chấm A-level tại Anh, thuật toán DCP đã hạ 35,6% lượt chấm đi 1 bậc, 3,3% đi 2 bậc và 0,2% đi 3 bậc trở lên (tổng 39,1%); mô hình đặt trọng số cao hơn vào điểm giáo viên với lớp dưới 15 học sinh; tỷ lệ điểm A trở lên ở trường tư thục tăng +4,7 điểm phần trăm so với +2,0 ở trường công lập tổng hợp và +0,3 ở khối Sixth form/FE. Ngày 17/08/2020, Chủ tịch Ofqual thừa nhận cách làm này gây "nỗi đau thực sự và tổn hại niềm tin công chúng" ("real anguish and damaged public confidence"), tạo gánh nặng khiếu nại cho giáo viên, và quyết định chuyển sang công nhận điểm giáo viên đề xuất (CAG) hoặc điểm chuẩn hóa tùy mức cao hơn [2].<br>**Nhận định của tôi:** Việc dùng thành tích lịch sử của trường làm biến chính để điều chỉnh điểm cá nhân đã khiến học sinh học giỏi tại các trường công lập có lịch sử điểm thấp hoặc sĩ số lớn bị kéo tụt điểm bất công so với học sinh ở trường tư thục có lớp nhỏ dưới 15 người; đây là suy luận của tôi kết nối cơ chế mô hình và bảng số liệu [1].<br>**Chưa có bằng chứng:** Nguồn [1] mô tả DCP là mô hình chuẩn hóa thống kê (statistical standardisation model), không có bằng chứng hệ thống này sử dụng machine learning hay deep learning. Ngoài ra, hai nguồn [1] [2] không thống kê chính xác số học sinh cá thể (vì 718.276 là lượt chấm môn thi) hay số thí sinh bị mất suất vào đại học vĩnh viễn sau quyết định đảo ngược ngày 17/08/2020. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Thuật toán chuẩn hóa DCP tự động điều chỉnh và ban hành điểm thi A-level chính thức vào ngày 13/08/2020 (hạ điểm so với đánh giá của giáo viên) trước khi học sinh nhận kết quả xét tuyển đại học, mà không có cơ chế rà soát thủ công từng trường hợp trước khi công bố [1] [2]. |
+| 2. Stakeholder bị ảnh hưởng | Học sinh thi A-level (đặc biệt là học sinh tại trường công lập tổng hợp và khối Sixth form/FE có sĩ số lớn — người bị chấm điểm, không trực tiếp vận hành hệ thống); giáo viên và ban giám hiệu nhà trường (bị gạt kết quả đánh giá và chịu gánh nặng nộp đơn khiếu nại); phụ huynh và các trường đại học (không trực tiếp dùng thuật toán nhưng bị xáo trộn kế hoạch xét tuyển và tâm lý gia đình). |
+| 3. Failure mode | **Thiên lệch (Bias / fairness)** — có căn cứ: thuật toán dựa vào thành tích lịch sử của trường và ưu tiên điểm giáo viên cho nhóm dưới 15 học sinh, dẫn đến mức tăng tỷ lệ điểm A trở lên chênh lệch rõ rệt giữa trường tư thục (+4,7 điểm phần trăm) với trường công lập tổng hợp (+2,0) và khối Sixth form/FE (+0,3) [1].<br>**Không chuyển người (Escalation failure)** — có căn cứ: hệ thống ban hành trực tiếp điểm bị hạ cho 39,1% lượt chấm (gồm 3,5% bị hạ từ 2 bậc trở lên) mà không chuyển ca chênh lệch lớn cho con người xem xét trước, đẩy gánh nặng sang quy trình khiếu nại sau khi công bố như Chủ tịch Ofqual thừa nhận trong [2]. |
+| 4. Layer bắt đầu lỗi | **Model** — có căn cứ từ báo cáo kỹ thuật của Ofqual [1]: mô hình Direct Centre Performance (DCP) sử dụng dữ liệu thành tích lịch sử của trường làm đầu vào chuẩn hóa và áp dụng quy tắc trọng số khác biệt cho lớp dưới 15 học sinh, tạo ra sai lệch hệ thống theo quy mô lớp và loại trường.<br>**Safety system (quy trình guardrail và chuyển người):** có căn cứ một phần từ [2] — thiếu ngưỡng chặn hoặc quy trình rà soát con người trước khi công bố các ca bị hạ từ 2–3 bậc, chỉ dựa vào khiếu nại hậu kiểm (sau đó Ofqual thừa nhận cách tiếp cận này tạo gánh nặng lớn cho trường học và giáo viên [2]). |
+| 5. Harm xảy ra là gì? | **Học sinh thi A-level:** bị hạ điểm chính thức (đã xảy ra với 39,1% lượt chấm A-level ngày 13/08/2020 [1]), chịu căng thẳng và đau khổ tinh thần lớn (đã xảy ra, được Ofqual thừa nhận trong [2]); có nguy cơ trượt nguyện vọng đại học, mất học bổng hoặc gián đoạn lộ trình học tập (nguy cơ cao trong 4 ngày trước khi Ofqual đảo ngược quyết định ngày 17/08/2020 [2]).<br>**Giáo viên và nhà trường:** chịu áp lực và gánh nặng hành chính khi phải chuẩn bị hồ sơ khiếu nại thay vì chuẩn bị năm học mới (đã xảy ra, nêu rõ trong [2]).<br>**Phụ huynh và trường đại học (không trực tiếp dùng sản phẩm):** gia đình chịu bất an tâm lý (đã xảy ra); trường đại học đối mặt nguy cơ rối loạn chỉ tiêu tuyển sinh khi kết quả bị đảo ngược sau công bố (nguy cơ). |
+| 6. Harm lens | Opportunity loss (mất cơ hội trúng tuyển đại học đúng nguyện vọng) · Dignity loss (bất công khi điểm cá nhân bị quyết định bởi lịch sử trường học) · Mental / emotional distress (căng thẳng tâm lý nghiêm trọng). |
+| 7. Severity | **Cao** — trong tuyên bố ngày 17/08/2020 [2], Chủ tịch Ofqual thừa nhận hệ thống đã tạo ra "a distressing time for students" và gây "real anguish and damaged public confidence" (nỗi đau thực sự và tổn hại niềm tin công chúng), ảnh hưởng trực tiếp tới bước chuyển lên đại học của học sinh đến mức phải hủy bỏ kết quả thuật toán [2]. |
+| 8. Scale | 718.276 lượt chấm A-level tại Anh được đưa qua thuật toán, trong đó 39,1% lượt chấm bị hạ điểm (35,6% hạ 1 bậc; 3,3% hạ 2 bậc; 0,2% hạ 3 bậc trở lên) [1]. (Lưu ý: nguồn công bố theo lượt chấm môn thi, không công bố số học sinh cá thể.) |
+| 9. Probability | Trên toàn bộ 718.276 lượt chấm A-level mùa hè 2020 tại Anh, tỷ lệ bị thuật toán hạ điểm so với đánh giá của giáo viên là 39,1% (35,6% hạ 1 bậc; 3,3% hạ 2 bậc; 0,2% hạ từ 3 bậc trở lên) [1]. |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity chấm Cao dựa trực tiếp trên tuyên bố chính thức của Chủ tịch Ofqual trong [2] về nỗi đau tinh thần, mất niềm tin công chúng và việc phải hủy bỏ thuật toán. Scale và Probability dựa trực tiếp trên Bảng 9.8 (trang 135) của báo cáo Ofqual [1] với 718.276 lượt chấm A-level và tổng 39,1% lượt chấm bị hạ điểm (35,6% + 3,3% + 0,2%). Frequency ghi "Chưa đủ dữ liệu để đánh giá" vì thuật toán chỉ được áp dụng một lần duy nhất cho kỳ thi đặc biệt mùa hè 2020 (hủy thi do COVID-19) và bị dừng sau 4 ngày công bố (13/08–17/08/2020) [1] [2], không có dữ liệu tần suất lặp lại theo thời gian. |
